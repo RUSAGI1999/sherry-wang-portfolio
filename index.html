@@ -2,314 +2,1356 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="汪静 Sherry Wang 的作品集：AI 创意设计、商业 IP 与视觉设计。">
-  <meta name="theme-color" content="#e9e8e2">
-  <title>Sherry Wang - AI Creative Designer</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=4">
-  <script>document.documentElement.classList.add('js');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e9e6de">
+  <link rel="icon" href="portfolio-site/assets/favicon.svg" type="image/svg+xml">
+  <title>Sherry Wang - Portfolio</title>
+  <style>
+    @font-face {
+      font-family: "PortfolioPixel";
+      src: url("data:font/woff2;base64,d09GMgABAAAAAAbEAAsAAAAAEfQAAAZ2AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAgXoRCAqYaJJPATYCJAOBRAtkAAQgBYMoByAbtg2jooxwSsj+IoE3pXUSSkw6GlWMKisMM443lOJ6//96RPV7W897lxJkGYX5pxCGkyQhKY/DKLwB4XCUp9B7tba9e1d8EdGkjcaQTEKH2imFEokkEoPzdpW+eoYMKAP0v3TpD7Um6E6TzkBVCPb91RX9rTu75C5EsvfLTLKDLcoB7qyZkwN4TkdQEejAViXAGoE51VK71uVV5t2v1RsuXbwR8jVK5FHK5PZt+/dPfJhqouGZSIhmSaySRFMjxcw6nJOb0BDeEOaFSbr5xe6ht1d6jbH5509N4t86TUXWUcoxlBBKCIAQTfuhhQAdnz1RI6A83nR1u2xRvqUCY/AXrrB+uIFYFCqoGxqb0xh8mVKjt7p9VbiSV9UyNiMzWEKFWm9yCEX9Ec76rIKuEs3mfHFeGvgfyygAez3g3pzNBTyKAdyKy2nJS0FpGSVlBRVETR0VYIQ4DbyIhChBkygpxmUwSRQei0pj0/lAqnSAAeAN8ACMNgCjdwDMAGiYCLpJgwggE8RwVzRtjHIlF6vr15mf1nqM17eX5yOmyzWdr1jO7Yoh82C5YvPgpCJjf7mqVrcrKvYr5qFyNVdXsz8qaro/zTmNkslCIkPsJxcF2RzLm8XmEHNekBXTxbYbbIJwHxrtOo0yPjONW4CMUUbygPOE0JRnPS6IBaf9Vv8tAJAl17GJknyDpAbopOs03cW0+2Jkx89tDG8vszx6dCaqokzl/RhMStGBENcu12w8sAk9U8Q40R2sC3l32DwTUPfyYDqbt/0f4sRNKkkAg2GdlTR2yrsfLAoOT2cdEMtclYa117W3PVSh1k1D6Dt2XAlmoyojaYRS+u9uIEXHh3ZJnv4Jp9IHZsKfuELPdTMVcW97xlvKIm1nMBQKyHedYVi4IrsfnNZ3AscyySMO2B9pv614J01FiGsoFZzrCa8bdq0nQSFRflA0GH/hv5w4xxE0VgMxRg9LJ3h5XyNhAS6DcTq8wH8ObpM73bf4mwP6nGLy0mdmFXkiOTZyZ+V5Kb+PuQlIf2krh+kJE+186LF01/OhPTRK1DnhOa36zwEFrlNw/lrBMJzsAhgGDOySLyalsjTS0Fl0InACBJkAlREtjrq4nlUEHWqkMA8GQoBBWIokonYEnkRUuLU7jmSr6gGlVyKjbEF8vp7iWHzGG/BaRvDT+DHws/taQ+GS7GJcuKsjT6ImeTCK0eZRrICbm9BE8R/5K3anWDke6DEE7FGsUHoEa2XdvQt6rYao5xPLg5dYD6be+xi9IBea0NTNWMFoN1Wjvru+LyhRkOK62dLZkk9nBc9yxpnASQACei8PGO9Kwm6lFFthovc5Rv1MKcfAjHrOT14SD3QPetBd2k2XilurSLCLKS5uppSlcXI7UvBHQUNmCBjoVSCRFCDmEhABvaB7G2RASDXxTSFLqzMobnCMk1KSZBeuTBNXufrkpAU7jMpIqKqToQn81/+LoUjRf4VQAQorjw0C3zIE8ADKZAWwwCy3DYuAnu08O5FWY9VlC0txImDM3+gYh94o3F6nhIhjyABYGGfUt/w8oAa4n0X66eDNp9z+5I0IJ2D/WszAegJaxNu1wT016A3YF9/8jLUnqbLBud9MjpczVK+MAcmfXmG1ry4Lm3850QMf4QMdpQh8g2UHepOEbwXzzzjWFIDaTjBYdzFWBBnHwIYkKqcDKrvnZwX6Qd4INE+NcpO6/i4lFJ5A+4uTuc0syzLY1vEmtb9+VYWS1L6sxC9pT3UnsCedAB+6xWX5TF5ho3JkOs41GMc0ZtY4y3i7EK6Uevq7FtFkv+1WUL1VolizDkVefBw8lDpOYDcynnikDwJKpcWymkHwyD95/dKJ03bL/1RhvvB7d/ownlibu7QXQkQr0H9U/zeKf54nioOHnnBv/x3aogO6U2z49zhJB/rII/nq1ZB/DV3tw5dkVUqAH9V30ybiQ/a+HHBrZH9BuR/ZRa/yzf0PujLRDdzj6e6QAWUOVog1Qgye2sKQkWRSf8gmCj7ZlB4+m+GnYCFLZ3P8lL0MT8+UZLX5HXqtzgUquSGhjpbsjpZq50ldUmp727kBzUywEFZjZwy7qTWqz4ZVTskbtZjA5jrXdQ0NQr3VlB81JXvARpw7V/PNaqb9tUKr+YldHCvkXeWGG0euer/RE1Pj/rU62N9tkjtOxH2qjQilPJgBrACKhhYhOVWHMKK42iACAA==") format("woff2");
+      font-display: swap;
+      font-style: normal;
+      font-weight: 400;
+    }
+
+    :root {
+      --paper: #e9e6de;
+      --paper-light: #f5f1e8;
+      --ink: #181817;
+      --pink: #f5b7d1;
+      --pink-bright: #ffd6e7;
+      --blue: #a9d4db;
+      --blue-deep: #58a7c4;
+      --silver: #b7b8b4;
+      --muted: #6e6b65;
+      --ease: cubic-bezier(.18, .82, .25, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      width: 100%;
+      min-height: 100%;
+      margin: 0;
+      overflow: hidden;
+      background: #181817;
+    }
+
+    body {
+      display: grid;
+      place-items: center;
+      color: var(--ink);
+      font-family: "Hiragino Sans GB", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+
+    button {
+      color: inherit;
+      font: inherit;
+    }
+
+    .cover {
+      position: relative;
+      width: min(100vw, 177.7778vh);
+      height: min(100vh, 56.25vw);
+      container-type: size;
+      overflow: hidden;
+      isolation: isolate;
+      background:
+        linear-gradient(112deg, rgba(255,255,255,.4), transparent 34%),
+        radial-gradient(circle at 48% 40%, rgba(255,255,255,.62), transparent 28%),
+        var(--paper);
+    }
+
+    .cover::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 20;
+      pointer-events: none;
+      opacity: .25;
+      mix-blend-mode: multiply;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E");
+    }
+
+    .cover::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 19;
+      pointer-events: none;
+      background:
+        linear-gradient(90deg, rgba(255,255,255,.12), transparent 8%, transparent 92%, rgba(40,40,40,.08)),
+        repeating-linear-gradient(0deg, rgba(0,0,0,.018) 0 1px, transparent 1px 4px);
+      mix-blend-mode: multiply;
+    }
+
+    .doodles {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: visible;
+    }
+
+    .doodles .flow {
+      stroke-dasharray: 1300;
+      stroke-dashoffset: 0;
+      animation: brushFlow 22s linear infinite;
+    }
+
+    .doodles .pink-paint {
+      fill: none;
+      stroke: var(--pink);
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .doodles .pink-ghost {
+      fill: none;
+      stroke: rgba(78, 76, 73, .58);
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .doodles .blue-paint {
+      fill: none;
+      stroke: rgba(123, 190, 201, .32);
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .doodles .blue-star {
+      fill: var(--blue-deep);
+      animation: starFloat 3.4s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+
+    @keyframes brushFlow {
+      to { stroke-dashoffset: -1300; }
+    }
+
+    @keyframes starFloat {
+      0%, 100% { transform: translateY(0) rotate(-5deg); }
+      50% { transform: translateY(-11px) rotate(8deg); }
+    }
+
+    .topbar {
+      position: absolute;
+      z-index: 8;
+      top: 4.2cqw;
+      left: 4.4cqw;
+      right: 4.4cqw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 1.2cqw;
+    }
+
+    .brand-mark {
+      width: 3.6cqw;
+      height: 3.6cqw;
+      display: grid;
+      place-items: center;
+      border: .13cqw solid var(--ink);
+      border-radius: 50%;
+      font-family: Georgia, serif;
+      font-size: 2.15cqw;
+      font-style: italic;
+      line-height: 1;
+      background: rgba(245, 241, 232, .32);
+    }
+
+    .brand-copy {
+      display: grid;
+      gap: .18cqw;
+      font-family: "PortfolioPixel", monospace;
+      font-size: .69cqw;
+      line-height: 1.45;
+      letter-spacing: .03em;
+      text-transform: uppercase;
+    }
+
+    .sound-toggle {
+      min-width: 9.2cqw;
+      padding: .85cqw 1.15cqw;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: .7cqw;
+      border: .12cqw solid var(--ink);
+      border-radius: 999px;
+      background: rgba(245, 241, 232, .54);
+      font-family: "PortfolioPixel", monospace;
+      font-size: .68cqw;
+      text-transform: uppercase;
+      letter-spacing: .03em;
+      cursor: none;
+      pointer-events: auto;
+      transition: background .25s, color .25s, transform .25s var(--ease);
+    }
+
+    .sound-toggle:hover {
+      color: var(--paper-light);
+      background: var(--ink);
+      transform: translateY(-2px);
+    }
+
+    .sound-toggle .sound-icon {
+      position: relative;
+      width: 1.15cqw;
+      height: .9cqw;
+      display: inline-block;
+    }
+
+    .sound-toggle .sound-icon::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .2cqw;
+      width: .34cqw;
+      height: .5cqw;
+      background: currentColor;
+      clip-path: polygon(0 30%, 40% 30%, 100% 0, 100% 100%, 40% 70%, 0 70%);
+    }
+
+    .sound-toggle .sound-icon::after {
+      content: "";
+      position: absolute;
+      top: .1cqw;
+      right: -.2cqw;
+      width: .58cqw;
+      height: .58cqw;
+      border: .13cqw solid currentColor;
+      border-left: 0;
+      border-top-color: transparent;
+      border-bottom-color: transparent;
+      border-radius: 50%;
+      opacity: .25;
+    }
+
+    .sound-toggle[aria-pressed="true"] .sound-icon::after {
+      opacity: 1;
+    }
+
+    .dial-zone {
+      position: absolute;
+      inset: 0;
+    }
+
+    .dial-shadow {
+      position: absolute;
+      z-index: 0;
+      top: 54%;
+      left: 50%;
+      width: 48cqw;
+      height: 12cqw;
+      border-radius: 50%;
+      background: rgba(20, 20, 19, .17);
+      filter: blur(1.7cqw);
+      transform: translate(-50%, -40%) rotate(-2deg);
+    }
+
+    .phone {
+      position: absolute;
+      z-index: 3;
+      top: 52%;
+      left: 50.5%;
+      width: 41.5cqw;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      outline: none;
+      touch-action: none;
+      cursor: none;
+      transform: translate(-50%, -50%);
+      background:
+        radial-gradient(circle at 35% 28%, rgba(255,255,255,.95), transparent 21%),
+        radial-gradient(circle at 62% 74%, rgba(255,255,255,.36), transparent 20%),
+        conic-gradient(from 215deg, #8f918e, #d7d7d2 8%, #a9aaa6 16%, #eeece6 25%, #a4a5a1 39%, #d5d5cf 49%, #92938f 63%, #e1e0da 76%, #a0a19d 87%, #8f918e);
+      box-shadow:
+        0 1.35cqw 2.4cqw rgba(21,21,19,.34),
+        0 .65cqw 0 rgba(59,58,55,.3),
+        inset 0 .4cqw .8cqw rgba(255,255,255,.75),
+        inset 0 -.8cqw 1.3cqw rgba(0,0,0,.34);
+      transition: box-shadow .3s;
+    }
+
+    .phone::before {
+      content: "";
+      position: absolute;
+      inset: 4.4%;
+      border-radius: 50%;
+      border: .13cqw solid rgba(255,255,255,.72);
+      box-shadow: inset 0 0 .9cqw rgba(0,0,0,.22), 0 .2cqw 0 rgba(255,255,255,.35);
+      pointer-events: none;
+    }
+
+    .phone.dragging {
+      cursor: none;
+      box-shadow:
+        0 1.8cqw 2.8cqw rgba(21,21,19,.38),
+        0 .7cqw 0 rgba(59,58,55,.3),
+        inset 0 .4cqw .8cqw rgba(255,255,255,.8),
+        inset 0 -.8cqw 1.3cqw rgba(0,0,0,.34);
+    }
+
+    .dial {
+      position: absolute;
+      inset: 7%;
+      border-radius: 50%;
+      will-change: transform;
+      transform: rotate(0deg);
+      background:
+        radial-gradient(circle, #f1ece2 0 22.6%, #d8d6cf 22.7% 23.1%, transparent 23.2%),
+        radial-gradient(circle, transparent 0 42%, rgba(255,255,255,.35) 42.2% 43.2%, transparent 43.4%),
+        radial-gradient(circle at 45% 37%, #dad9d4, #b9b9b4 58%, #a1a29e 100%);
+      box-shadow:
+        inset 0 .45cqw .75cqw rgba(255,255,255,.75),
+        inset 0 -.7cqw 1.1cqw rgba(0,0,0,.23),
+        0 .35cqw .55cqw rgba(0,0,0,.22);
+    }
+
+    .dial::before {
+      content: "";
+      position: absolute;
+      inset: 36.8%;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 40% 34%, #fffdf8, #ece6dc 55%, #d5d0c6 100%);
+      box-shadow:
+        inset 0 .3cqw .55cqw rgba(255,255,255,.8),
+        inset 0 -.2cqw .5cqw rgba(0,0,0,.1);
+    }
+
+    .number {
+      position: absolute;
+      z-index: 3;
+      top: 50%;
+      left: 50%;
+      width: 8.05cqw;
+      height: 8.05cqw;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: #161615;
+      background:
+        radial-gradient(circle at 38% 28%, #fff, #fbfaf5 54%, #d8d4c9 100%);
+      box-shadow:
+        inset 0 .2cqw .35cqw rgba(255,255,255,.9),
+        inset 0 -.18cqw .35cqw rgba(0,0,0,.14),
+        0 .18cqw .25cqw rgba(0,0,0,.24);
+      transform:
+        translate(-50%, -50%)
+        rotate(var(--angle))
+        translateY(-14.35cqw)
+        rotate(calc(var(--angle) * -1));
+      transform-origin: center;
+      cursor: none;
+      text-decoration: none;
+      transition: filter .25s, box-shadow .25s;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .number::before {
+      content: "";
+      position: absolute;
+      inset: 9%;
+      border: .085cqw solid rgba(25,25,24,.14);
+      border-radius: 50%;
+    }
+
+    .number .digit {
+      position: relative;
+      z-index: 2;
+      display: inline-block;
+      font-family: "PortfolioPixel", monospace;
+      font-size: 4.15cqw;
+      line-height: 1;
+      transition: transform .24s var(--ease);
+    }
+
+    .number .star {
+      position: absolute;
+      z-index: 4;
+      right: 1.05cqw;
+      bottom: 1.18cqw;
+      width: 1.3cqw;
+      height: 1.3cqw;
+      background: var(--blue-deep);
+      clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 94%, 50% 72%, 21% 94%, 32% 57%, 2% 35%, 39% 35%);
+      filter: saturate(.7);
+      transition: transform .24s var(--ease), filter .24s, opacity .24s;
+    }
+
+    .number:hover,
+    .number:focus-visible,
+    .number.is-active {
+      filter: brightness(1.03);
+      box-shadow:
+        inset 0 .2cqw .35cqw rgba(255,255,255,.95),
+        inset 0 -.18cqw .35cqw rgba(0,0,0,.12),
+        0 .24cqw .38cqw rgba(0,0,0,.26),
+        0 0 0 .18cqw rgba(169, 212, 219, .5);
+    }
+
+    .number:hover .digit,
+    .number:focus-visible .digit,
+    .number.is-active .digit {
+      animation: digitHop .38s var(--ease);
+    }
+
+    .number:hover .star,
+    .number:focus-visible .star,
+    .number.is-active .star {
+      filter: brightness(1.15) drop-shadow(0 0 .3cqw rgba(74, 165, 208, .8));
+      transform: translateY(-.42cqw) scale(1.15) rotate(8deg);
+    }
+
+    @keyframes digitHop {
+      0%, 100% { transform: translateY(0) scale(1); }
+      38% { transform: translateY(-.34cqw) scale(1.08); }
+      68% { transform: translateY(.05cqw) scale(.97); }
+    }
+
+    .dial-meta {
+      position: absolute;
+      z-index: 1;
+      top: 17.5%;
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: "PortfolioPixel", monospace;
+      font-size: .55cqw;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      opacity: .45;
+    }
+
+    .finger-stop {
+      position: absolute;
+      z-index: 6;
+      right: 13.5%;
+      bottom: 16%;
+      width: 6.8%;
+      height: 18%;
+      border-radius: 68% 12% 54% 20%;
+      pointer-events: none;
+      transform: rotate(-34deg);
+      background:
+        linear-gradient(100deg, #7f817e, #efeee9 28%, #a2a39f 62%, #f4f2ec 84%, #7f817e);
+      box-shadow:
+        inset .13cqw .13cqw .2cqw rgba(255,255,255,.75),
+        inset -.13cqw -.18cqw .25cqw rgba(0,0,0,.3),
+        .14cqw .26cqw .34cqw rgba(0,0,0,.3);
+    }
+
+    .portfolio {
+      position: absolute;
+      z-index: 9;
+      top: 48.2%;
+      left: 50%;
+      width: 94%;
+      margin: 0;
+      color: var(--pink-bright);
+      font-family: "PortfolioPixel", monospace;
+      font-size: 13.85cqw;
+      font-weight: 400;
+      line-height: .8;
+      letter-spacing: -.048em;
+      text-align: center;
+      white-space: nowrap;
+      pointer-events: none;
+      transform: translate(-50%, -50%);
+      -webkit-text-stroke: .047em var(--ink);
+      paint-order: stroke fill;
+      text-shadow:
+        .05em .055em 0 rgba(25, 25, 24, .12),
+        0 0 .03em rgba(255,255,255,.6);
+      filter: drop-shadow(0 .14cqw 0 rgba(255,255,255,.5));
+    }
+
+    .portfolio .char {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(-.18em) scale(.96);
+    }
+
+    .cover.is-loaded .portfolio .char {
+      animation:
+        pixelIn .17s steps(2, end) forwards,
+        microFlicker .5s steps(2, end) calc(.72s + var(--i) * .075s);
+      animation-delay: calc(.72s + var(--i) * .075s), calc(.72s + var(--i) * .075s);
+    }
+
+    @keyframes pixelIn {
+      0% { opacity: 0; transform: translateY(-.18em) scale(.96); filter: brightness(2.4); }
+      45% { opacity: 1; transform: translateY(.02em) scale(1.015); filter: brightness(1.8); }
+      100% { opacity: 1; transform: translateY(0) scale(1); filter: brightness(1); }
+    }
+
+    @keyframes microFlicker {
+      0%, 100% { opacity: 1; }
+      16% { opacity: .35; }
+      28% { opacity: 1; }
+      37% { opacity: .75; }
+      48% { opacity: 1; }
+    }
+
+    .role-tag {
+      position: absolute;
+      z-index: 10;
+      top: 31.5%;
+      left: 57.5%;
+      padding: .65cqw 1cqw;
+      font-family: "PortfolioPixel", monospace;
+      font-size: .62cqw;
+      letter-spacing: .03em;
+      text-transform: uppercase;
+      background: var(--pink-bright);
+      box-shadow: .18cqw .2cqw 0 rgba(24,24,23,.18);
+      transform: rotate(-2deg);
+      opacity: 0;
+    }
+
+    .cover.is-loaded .role-tag {
+      animation: tagAppear .45s var(--ease) 1.65s forwards;
+    }
+
+    @keyframes tagAppear {
+      from { opacity: 0; transform: translateY(10px) rotate(-4deg); }
+      to { opacity: 1; transform: translateY(0) rotate(-2deg); }
+    }
+
+    .receipt {
+      position: absolute;
+      z-index: 1;
+      width: 17.2cqw;
+      padding: 1.2cqw 1.25cqw .9cqw;
+      color: #252421;
+      background:
+        linear-gradient(105deg, rgba(255,255,255,.8), transparent 42%),
+        #f4f0e6;
+      border: 1px solid rgba(30,30,28,.14);
+      box-shadow: .5cqw .65cqw .9cqw rgba(30,30,28,.16);
+      transition: transform .35s var(--ease), box-shadow .35s var(--ease);
+    }
+
+    .receipt::before,
+    .receipt::after {
+      content: "";
+      position: absolute;
+      top: 7%;
+      bottom: 7%;
+      width: 1px;
+      border-left: .11cqw dashed rgba(36,35,32,.26);
+      opacity: 0;
+      transition: opacity .25s;
+    }
+
+    .receipt::before { left: .38cqw; }
+    .receipt::after { right: .38cqw; }
+
+    .receipt:hover {
+      box-shadow: .8cqw .9cqw 1.3cqw rgba(30,30,28,.22);
+      transform: translateY(-.55cqw) rotate(var(--receipt-rotate));
+    }
+
+    .receipt:hover::before,
+    .receipt:hover::after {
+      opacity: 1;
+    }
+
+    .receipt-left {
+      --receipt-rotate: -5deg;
+      left: 3.4cqw;
+      bottom: 4.2cqw;
+      transform: rotate(var(--receipt-rotate));
+    }
+
+    .receipt-right {
+      --receipt-rotate: 6deg;
+      top: 8.4cqw;
+      right: 3.6cqw;
+      width: 15.6cqw;
+      transform: rotate(var(--receipt-rotate));
+    }
+
+    .receipt-head {
+      display: flex;
+      justify-content: space-between;
+      padding-bottom: .55cqw;
+      border-bottom: 1px dashed #595852;
+      font-family: "PortfolioPixel", monospace;
+      font-size: .63cqw;
+      text-transform: uppercase;
+    }
+
+    .receipt-main {
+      margin: .65cqw 0 .5cqw;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2.25cqw;
+      line-height: .94;
+      letter-spacing: -.04em;
+    }
+
+    .receipt-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: .34cqw 0;
+      border-bottom: 1px solid rgba(30,30,28,.18);
+      font-family: "PortfolioPixel", monospace;
+      font-size: .54cqw;
+      letter-spacing: .02em;
+      text-transform: uppercase;
+    }
+
+    .receipt-oval {
+      display: inline-grid;
+      place-items: center;
+      min-width: 4.5cqw;
+      min-height: 1.45cqw;
+      border: .1cqw solid #31312e;
+      border-radius: 50%;
+      font-family: Georgia, serif;
+      font-size: .75cqw;
+      text-transform: none;
+    }
+
+    .receipt-stamp {
+      margin-top: .58cqw;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+    }
+
+    .receipt-stamp strong {
+      font-family: Georgia, serif;
+      font-size: 1.25cqw;
+      font-weight: 400;
+      line-height: .85;
+    }
+
+    .barcode {
+      width: 7.8cqw;
+      height: 1.9cqw;
+      background: repeating-linear-gradient(90deg, #20201e 0 2px, transparent 2px 4px, #20201e 4px 5px, transparent 5px 8px, #20201e 8px 12px, transparent 12px 14px);
+      opacity: .88;
+    }
+
+    .receipt-copy {
+      margin: .62cqw 0 0;
+      font-size: .59cqw;
+      line-height: 1.6;
+    }
+
+    .chapter-readout {
+      position: absolute;
+      z-index: 8;
+      left: 50%;
+      bottom: 2.3cqw;
+      width: 18.5cqw;
+      padding: .7cqw 1.1cqw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1cqw;
+      border: 1px solid rgba(24,24,23,.55);
+      background: rgba(245,241,232,.76);
+      font-family: "PortfolioPixel", monospace;
+      font-size: .58cqw;
+      text-transform: uppercase;
+      transform: translateX(-50%);
+    }
+
+    .chapter-readout span:first-child {
+      color: var(--muted);
+    }
+
+    .chapter-readout strong {
+      font-weight: 400;
+    }
+
+    .hint {
+      position: absolute;
+      z-index: 8;
+      right: 4.4cqw;
+      bottom: 2.7cqw;
+      max-width: 15cqw;
+      font-size: .66cqw;
+      line-height: 1.7;
+      text-align: right;
+    }
+
+    .hint b {
+      display: block;
+      font-family: "PortfolioPixel", monospace;
+      font-size: .55cqw;
+      font-weight: 400;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+
+    .cursor-star {
+      position: fixed;
+      z-index: 100;
+      top: 0;
+      left: 0;
+      width: 22px;
+      height: 22px;
+      margin: -11px 0 0 -11px;
+      pointer-events: none;
+      opacity: 0;
+      background: #75c9df;
+      clip-path: polygon(50% 0%, 62% 35%, 100% 38%, 70% 60%, 81% 100%, 50% 76%, 19% 100%, 30% 60%, 0 38%, 38% 35%);
+      filter: drop-shadow(1px 2px 0 rgba(18,40,50,.4));
+      transform: translate(-100px, -100px) rotate(-10deg);
+      transition: opacity .15s;
+    }
+
+    .pixel-burst {
+      position: fixed;
+      z-index: 99;
+      width: 6px;
+      height: 6px;
+      pointer-events: none;
+      background: var(--particle-color, var(--blue-deep));
+      animation: pixelBurst .55s steps(6, end) forwards;
+    }
+
+    @keyframes pixelBurst {
+      from { opacity: 1; transform: translate(0, 0) scale(1); }
+      to { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(.3); }
+    }
+
+    .chapter-toast {
+      position: absolute;
+      z-index: 30;
+      left: 50%;
+      top: 77%;
+      padding: .8cqw 1.1cqw;
+      color: var(--paper-light);
+      background: var(--ink);
+      font-family: "PortfolioPixel", monospace;
+      font-size: .58cqw;
+      letter-spacing: .03em;
+      text-transform: uppercase;
+      opacity: 0;
+      transform: translate(-50%, 12px);
+      pointer-events: none;
+      transition: opacity .25s, transform .35s var(--ease);
+    }
+
+    .chapter-toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    @media (pointer: fine) {
+      .cover,
+      .number,
+      .sound-toggle {
+        cursor: none;
+      }
+
+      .cursor-star.visible {
+        opacity: 1;
+      }
+    }
+
+    @media (max-width: 780px), (orientation: portrait) {
+      body {
+        align-items: stretch;
+      }
+
+      .cover {
+        width: 100vw;
+        height: 100svh;
+        min-height: 640px;
+      }
+
+      .topbar {
+        top: 22px;
+        left: 20px;
+        right: 20px;
+      }
+
+      .brand-mark {
+        width: 43px;
+        height: 43px;
+        border-width: 1.5px;
+        font-size: 25px;
+      }
+
+      .brand-copy {
+        gap: 2px;
+        font-size: 8px;
+      }
+
+      .brand {
+        gap: 11px;
+      }
+
+      .sound-toggle {
+        min-width: 92px;
+        padding: 9px 12px;
+        gap: 8px;
+        border-width: 1px;
+        font-size: 7px;
+      }
+
+      .sound-toggle .sound-icon {
+        width: 13px;
+        height: 12px;
+      }
+
+      .sound-toggle .sound-icon::before {
+        top: 2px;
+        width: 4px;
+        height: 7px;
+      }
+
+      .sound-toggle .sound-icon::after {
+        top: 1px;
+        right: -2px;
+        width: 7px;
+        height: 7px;
+        border-width: 1.5px;
+      }
+
+      .dial-shadow {
+        top: 56%;
+        width: min(92vw, 560px);
+        height: 23vw;
+        filter: blur(16px);
+      }
+
+      .phone {
+        top: 58%;
+        width: min(89vw, 560px);
+      }
+
+      .number {
+        width: 18.1%;
+        height: 18.1%;
+        transform:
+          translate(-50%, -50%)
+          rotate(var(--angle))
+          translateY(-28cqw)
+          rotate(calc(var(--angle) * -1));
+      }
+
+      .number .digit {
+        font-size: 9.3vw;
+      }
+
+      .number .star {
+        right: 2.4vw;
+        bottom: 2.7vw;
+        width: 2.8vw;
+        height: 2.8vw;
+      }
+
+      .dial-meta {
+        top: 16%;
+        font-size: 1.8vw;
+      }
+
+      .portfolio {
+        top: 27.5%;
+        width: 98%;
+        font-size: min(19.6vw, 126px);
+        -webkit-text-stroke-width: .05em;
+      }
+
+      .role-tag {
+        top: 35%;
+        left: 53%;
+        padding: 7px 10px;
+        font-size: 1.5vw;
+      }
+
+      .receipt-left {
+        width: 33vw;
+        max-width: 180px;
+        left: 18px;
+        bottom: 25px;
+        padding: 11px 12px 9px;
+      }
+
+      .receipt-right {
+        top: 72px;
+        right: 16px;
+        width: 27vw;
+        max-width: 150px;
+        padding: 9px 10px 8px;
+      }
+
+      .receipt-head {
+        padding-bottom: 5px;
+        font-size: 6px;
+      }
+
+      .receipt-main {
+        margin: 6px 0;
+        font-size: 19px;
+      }
+
+      .receipt-line {
+        padding: 3px 0;
+        font-size: 5.5px;
+      }
+
+      .receipt-oval {
+        min-width: 42px;
+        min-height: 18px;
+        font-size: 9px;
+      }
+
+      .receipt-copy {
+        font-size: 6px;
+      }
+
+      .receipt-stamp strong {
+        font-size: 13px;
+      }
+
+      .barcode {
+        width: 70px;
+        height: 18px;
+      }
+
+      .chapter-readout {
+        display: none;
+      }
+
+      .hint {
+        display: none;
+      }
+
+      .cursor-star {
+        display: none;
+      }
+    }
+
+    @media (max-height: 700px) and (orientation: landscape) {
+      .portfolio { font-size: 12.7cqw; }
+      .receipt-left { bottom: 2.5cqw; }
+      .chapter-readout { bottom: 1.2cqw; }
+      .hint { display: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
+  <main class="cover" id="cover" aria-label="Sherry Wang 作品集首页封面">
+    <svg class="doodles" viewBox="0 0 1920 1080" aria-hidden="true">
+      <path class="pink-ghost" d="M-80 78 C90 -25 170 18 155 91 C142 157 28 164 48 104 C62 61 218 51 253 112 C285 168 207 222 167 180 C127 140 242 60 339 48" stroke-width="58"/>
+      <path class="pink-paint flow" d="M-80 78 C90 -25 170 18 155 91 C142 157 28 164 48 104 C62 61 218 51 253 112 C285 168 207 222 167 180 C127 140 242 60 339 48" stroke-width="48"/>
+      <path class="pink-ghost" d="M1612 1048 C1600 914 1810 844 1907 886 C2015 931 1940 1076 1836 1060 C1766 1048 1794 941 1872 947 C1954 952 1976 1060 1903 1123" stroke-width="66"/>
+      <path class="pink-paint flow" d="M1612 1048 C1600 914 1810 844 1907 886 C2015 931 1940 1076 1836 1060 C1766 1048 1794 941 1872 947 C1954 952 1976 1060 1903 1123" stroke-width="54"/>
+      <path class="blue-paint flow" d="M864 112 C1220 35 1465 126 1503 311 C1529 437 1344 535 1212 489 C1085 445 1121 326 1211 322" stroke-width="49"/>
+      <path class="blue-paint flow" d="M1253 833 C1467 697 1665 683 1792 774 C1914 861 1877 981 1727 982 C1587 982 1534 860 1627 806" stroke-width="40" opacity=".75"/>
+      <path class="pink-ghost" d="M-22 520 C63 444 181 457 191 535 C200 604 105 621 57 586 C1 545 92 491 168 506" stroke-width="51"/>
+      <path class="pink-paint flow" d="M-22 520 C63 444 181 457 191 535 C200 604 105 621 57 586 C1 545 92 491 168 506" stroke-width="42"/>
+      <path class="blue-paint" d="M545 119 C354 156 281 259 319 358" stroke-width="25" opacity=".6"/>
+      <path class="blue-paint" d="M1515 511 C1617 538 1678 618 1645 701" stroke-width="17" opacity=".45"/>
+      <path class="blue-star" d="M1111 230 l14 34 36 3 -28 24 9 35 -31-19 -31 19 9-35 -28-24 36-3z"/>
+      <path class="blue-star" d="M1272 488 l10 24 26 2 -20 17 6 25 -22-13 -22 13 6-25 -20-17 26-2z" style="animation-delay:-1.3s"/>
+      <path class="blue-star" d="M556 765 l9 22 24 2 -18 16 6 23 -21-13 -21 13 6-23 -18-16 24-2z" style="animation-delay:-2.4s"/>
+    </svg>
 
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="返回首页">
-      <span class="brand-mark">aw</span>
-      <span class="brand-copy">Sherry Wang<br>Portfolio 2026</span>
-    </a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="site-nav" id="site-nav" aria-label="主导航">
-      <a href="#work">Selected Work</a>
-      <a href="#about">About</a>
-      <a href="#process">Process</a>
-      <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-intro reveal">
-        <span class="eyebrow">AI Creative Designer · 5 years</span>
-        <span class="availability"><i></i> Open for new opportunities</span>
+    <header class="topbar">
+      <div class="brand" aria-label="Sherry Wang Portfolio 2026">
+        <span class="brand-mark">aw</span>
+        <span class="brand-copy"><span>Sherry Wang</span><span>AI Creative Designer</span></span>
       </div>
+      <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" aria-label="开启机械音效">
+        <span class="sound-icon" aria-hidden="true"></span>
+        <span>Sound off</span>
+      </button>
+    </header>
 
-      <div class="hero-layout">
-        <div class="hero-copy">
-          <p class="hero-index">Portfolio / 2026</p>
-          <h1 class="hero-title reveal">
-            <span class="title-small">Creative</span>
-            <span class="title-script">by</span>
-            <span class="title-main">Sherry</span>
-          </h1>
-          <div class="hero-bottom reveal">
-            <p>把创意、趋势与 AI 生成素材，<br>组合成真正可交付的视觉系统。</p>
-            <a class="round-link" href="#work" aria-label="浏览精选作品">
-              <span>Explore<br>work</span>
-              <b aria-hidden="true">↓</b>
-            </a>
-          </div>
-        </div>
-
-        <div class="hero-art reveal">
-          <div class="hero-card">
-            <img src="assets/site-cover-intro.webp" alt="汪静作品集封面中的复古电话拼贴">
-            <span class="sticker sticker-pink">Make<br>it real!</span>
-            <span class="sticker sticker-cyan">AI × Design</span>
-            <span class="hero-card-note">visual systems<br>with personality</span>
-          </div>
-          <span class="scribble" aria-hidden="true">✳</span>
+    <section class="dial-zone" aria-label="拨号盘章节入口">
+      <div class="dial-shadow" aria-hidden="true"></div>
+      <div class="phone" id="phone">
+        <div class="dial" id="dial">
+          <span class="dial-meta" aria-hidden="true">ai · visual · 2026</span>
+          <div id="numbers"></div>
+          <div class="finger-stop" aria-hidden="true"></div>
         </div>
       </div>
 
-      <div class="hero-strip" aria-hidden="true">
-        <span>AI VISUAL</span><i>✳</i><span>IP DESIGN</span><i>✳</i><span>CREATIVE SYSTEM</span><i>✳</i>
-        <span>AI VISUAL</span><i>✳</i><span>IP DESIGN</span><i>✳</i><span>CREATIVE SYSTEM</span><i>✳</i>
-      </div>
+      <p class="role-tag">AI Visual Designer / 5 years</p>
+      <h1 class="portfolio" id="portfolio" aria-label="Portfolio"></h1>
     </section>
 
-    <section class="work-section section-shell" id="work">
-      <div class="section-heading reveal">
-        <div>
-          <span class="eyebrow">01 / Selected work</span>
-          <h2>Projects with<br><em>a point of view.</em></h2>
-        </div>
-        <p>从结构化工作流到有辨识度的商业视觉，<br>关注的不只是“好看”，更是如何有效生产。</p>
+    <aside class="receipt receipt-left" aria-label="设计师信息小票">
+      <div class="receipt-head"><span>Designer</span><span>No. 02</span></div>
+      <div class="receipt-main">Sherry<br>Wang</div>
+      <div class="receipt-line"><span>Creative field</span><span class="receipt-oval">AI visual</span></div>
+      <div class="receipt-line"><span>Experience</span><span>2021—2026</span></div>
+      <div class="receipt-stamp">
+        <strong>5 years<br>designing</strong>
+        <span class="barcode" aria-hidden="true"></span>
       </div>
+    </aside>
 
-      <div class="project-grid">
-        <article class="project project-wide reveal" data-project="workflow">
-          <button class="project-visual" type="button" aria-label="查看 AI 工作流项目">
-            <img src="assets/cover-workflow.webp" alt="AI 工作流项目封面，复古电话与粉色字体">
-            <span class="project-hover">View case <b>↗</b></span>
-          </button>
-          <div class="project-meta">
-            <span>01 · Strategy / Workflow</span>
-            <h3>AI Workflow</h3>
-            <p>从一张 AI 图，到一套可编辑、可衡量、可规模化的模板生产系统。</p>
-            <button class="text-link" type="button">Read case study <span>→</span></button>
-          </div>
-        </article>
-
-        <article class="project reveal" data-project="ip">
-          <button class="project-visual" type="button" aria-label="查看 IP 商业合作项目">
-            <img src="assets/cover-ip.webp" alt="IP 商业合作与视觉设计封面，银色电脑与粉色字体">
-            <span class="project-hover">View case <b>↗</b></span>
-          </button>
-          <div class="project-meta">
-            <span>02 · IP / Collaboration</span>
-            <h3>Characters in Play</h3>
-            <p>让经典 IP 进入用户的生活场景，从联名企划一直走到上线与复盘。</p>
-            <button class="text-link" type="button">Read case study <span>→</span></button>
-          </div>
-        </article>
-
-        <article class="project project-offset reveal" data-project="expressions">
-          <button class="project-visual" type="button" aria-label="查看视觉趋势项目">
-            <img src="assets/cover-expressions.webp" alt="视觉设计项目封面，复古电话与粉色字体">
-            <span class="project-hover">View case <b>↗</b></span>
-          </button>
-          <div class="project-meta">
-            <span>03 · Visual / Experiment</span>
-            <h3>Visual Expressions</h3>
-            <p>用实验字体、大胆色彩与超现实语言，把社交内容做成视觉事件。</p>
-            <button class="text-link" type="button">Read case study <span>→</span></button>
-          </div>
-        </article>
-
-        <article class="project reveal" data-project="branding">
-          <button class="project-visual" type="button" aria-label="查看餐饮品牌视觉项目">
-            <img src="assets/cover-branding.webp" alt="品牌设计项目封面，复古电话与粉色字体">
-            <span class="project-hover">View case <b>↗</b></span>
-          </button>
-          <div class="project-meta">
-            <span>04 · Brand / Commerce</span>
-            <h3>Taste, Made Visible</h3>
-            <p>从东方餐桌到甜品包装，用完整的视觉叙事建立品牌记忆点。</p>
-            <button class="text-link" type="button">Read case study <span>→</span></button>
-          </div>
-        </article>
+    <aside class="receipt receipt-right" aria-label="作品集版本小票">
+      <div class="receipt-head"><span>Portfolio</span><span>2026</span></div>
+      <div class="receipt-line"><span>Based in</span><span>China</span></div>
+      <div class="receipt-line"><span>Focus</span><span>AI × IP</span></div>
+      <p class="receipt-copy">Creative systems<br>with personality.</p>
+      <div class="receipt-stamp">
+        <strong>Edition<br>01</strong>
+        <span class="receipt-oval">Open</span>
       </div>
-    </section>
+    </aside>
 
-    <section class="about-section" id="about">
-      <div class="section-shell about-grid">
-        <div class="about-portrait reveal">
-          <div class="tape tape-top" aria-hidden="true"></div>
-          <img src="assets/portrait.webp" alt="汪静的肖像">
-          <span class="portrait-caption">Sherry / Hubei Institute of Fine Arts</span>
-          <span class="portrait-stamp" aria-hidden="true">5<br><small>years</small></span>
-        </div>
+    <div class="chapter-readout" aria-live="polite">
+      <span id="readoutIndex">01</span>
+      <strong id="readoutLabel">Drag the dial</strong>
+    </div>
 
-        <div class="about-copy">
-          <span class="eyebrow reveal">02 / About me</span>
-          <h2 class="reveal">Hi, I'm <em>Sherry.</em><br>Designer, system-builder,<br>curious human.</h2>
-          <div class="about-text reveal">
-            <p>5 年视觉设计经验，专注 AIGC 视觉探索与商业 IP 设计。从电商、餐饮到校园与社交媒体，我习惯在复杂场景里找到清晰、有趣、能被用户感受到的表达。</p>
-            <p>目前就职于 Canva 可画，担任 Graphic Designer。擅长将创意构思、趋势洞察与 AI 生成素材结合，并通过构图、排版与后期制作，把想法变成完整的视觉作品。</p>
-          </div>
-
-          <div class="facts reveal">
-            <div>
-              <span>Experience</span>
-              <strong>Canva 可画</strong>
-              <small>Graphic Designer · 2021—2026</small>
-            </div>
-            <div>
-              <span>Education</span>
-              <strong>湖北美术学院</strong>
-              <small>工业设计系</small>
-            </div>
-          </div>
-
-          <div class="skills reveal" aria-label="核心能力">
-            <span>AI Visual</span>
-            <span>IP Design</span>
-            <span>Art Direction</span>
-            <span>Template Systems</span>
-            <span>Visual Storytelling</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="process-section section-shell" id="process">
-      <div class="section-heading reveal">
-        <div>
-          <span class="eyebrow">03 / My process</span>
-          <h2>From a brief<br>to a <em>living system.</em></h2>
-        </div>
-        <p>设计不是孤立的画面输出。<br>它需要被理解、被使用、被验证。</p>
-      </div>
-
-      <div class="process-track">
-        <article class="process-step reveal">
-          <span class="step-no">01</span>
-          <div class="step-icon icon-target" aria-hidden="true"></div>
-          <h3>Find the signal</h3>
-          <p>拆解需求、用户与场景，在趋势里找到真正值得表达的视觉方向。</p>
-          <small>Research / Direction</small>
-        </article>
-        <article class="process-step reveal">
-          <span class="step-no">02</span>
-          <div class="step-icon icon-spark" aria-hidden="true"></div>
-          <h3>Make it tangible</h3>
-          <p>结合创意、Prompt 与设计语言，快速建立可判断的视觉原型。</p>
-          <small>Concept / AI Generation</small>
-        </article>
-        <article class="process-step reveal">
-          <span class="step-no">03</span>
-          <div class="step-icon icon-layers" aria-hidden="true"></div>
-          <h3>Build the system</h3>
-          <p>将素材拆解、修复、重组为可编辑模板，建立统一的质量标准。</p>
-          <small>Design / Quality Control</small>
-        </article>
-        <article class="process-step reveal">
-          <span class="step-no">04</span>
-          <div class="step-icon icon-loop" aria-hidden="true"></div>
-          <h3>Learn & scale</h3>
-          <p>用数据验证结果，把有效经验变成下一次协作与生产的起点。</p>
-          <small>Launch / Iteration</small>
-        </article>
-      </div>
-    </section>
-
-    <section class="archive-section" id="archive">
-      <div class="section-shell">
-        <div class="archive-heading reveal">
-          <span class="eyebrow">04 / Visual archive</span>
-          <h2>A few more<br><em>things I made.</em></h2>
-          <p>节庆模板、趋势实验、东方餐饮与甜品视觉。<br>点击作品可进入对应案例。</p>
-        </div>
-        <div class="archive-grid">
-          <button class="archive-card archive-tall reveal" type="button" data-project="expressions" data-page="21">
-            <img src="assets/work-hd/page-21.webp" alt="马年个性化模板" loading="lazy" decoding="async">
-            <span>Festive PLOG <b>↗</b></span>
-          </button>
-          <button class="archive-card reveal" type="button" data-project="expressions" data-page="22">
-            <img src="assets/work-hd/page-22.webp" alt="趋势视觉实验" loading="lazy" decoding="async">
-            <span>Trend Experiments <b>↗</b></span>
-          </button>
-          <button class="archive-card archive-wide reveal" type="button" data-project="branding" data-page="23">
-            <img src="assets/work-hd/page-23.webp" alt="粤菜品牌空间与菜单视觉" loading="lazy" decoding="async">
-            <span>Oriental Table <b>↗</b></span>
-          </button>
-          <button class="archive-card reveal" type="button" data-project="ip" data-page="18">
-            <img src="assets/work-hd/page-18.webp" alt="迪士尼和小企鹅 IP 模板" loading="lazy" decoding="async">
-            <span>Disney × Pingu <b>↗</b></span>
-          </button>
-          <button class="archive-card reveal" type="button" data-project="ip" data-page="16">
-            <img src="assets/work-hd/page-16.webp" alt="央视动漫联名互动体验" loading="lazy" decoding="async">
-            <span>Nezha Live <b>↗</b></span>
-          </button>
-          <button class="archive-card archive-wide reveal" type="button" data-project="branding" data-page="27">
-            <img src="assets/work-hd/page-27.webp" alt="甜品品牌商业视觉" loading="lazy" decoding="async">
-            <span>Sweet Campaign <b>↗</b></span>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section" id="contact">
-      <div class="contact-inner section-shell">
-        <div class="contact-kicker reveal">
-          <span>05 / Let's connect</span>
-          <span class="availability"><i></i> Available for collaboration</span>
-        </div>
-        <h2 class="reveal">Have a good idea?<br><em>Let's make it real.</em></h2>
-        <div class="contact-actions reveal">
-          <a class="email-link" href="mailto:1076536822@qq.com">
-            <span>1076536822@qq.com</span>
-            <b aria-hidden="true">↗</b>
-          </a>
-          <button class="copy-email" type="button" data-copy="1076536822@qq.com">Copy email</button>
-        </div>
-        <div class="contact-details reveal">
-          <div><span>Phone</span><a href="tel:15007195328">150 0719 5328</a></div>
-          <div><span>WeChat</span><p>Kuromi_iukio</p></div>
-          <div><span>Location</span><p>China · Flexible / Remote</p></div>
-        </div>
-        <div class="contact-mark" aria-hidden="true">AW</div>
-      </div>
-      <footer class="site-footer section-shell">
-        <span>© 2026 Sherry Wang</span>
-        <span>AI Creative Designer</span>
-        <a href="assets/portfolio.pdf?v=hd" target="_blank" rel="noopener">Download full portfolio ↗</a>
-      </footer>
-    </section>
+    <p class="hint"><b>Drag / click</b>转动拨号盘，选择一个章节</p>
+    <div class="chapter-toast" id="chapterToast" role="status"></div>
+    <div class="cursor-star" id="cursorStar" aria-hidden="true"></div>
   </main>
 
-  <dialog class="project-dialog" id="project-dialog" aria-labelledby="dialog-title">
-    <div class="dialog-shell">
-      <div class="dialog-topbar">
-        <div>
-          <span class="dialog-kicker" id="dialog-kicker">Selected work</span>
-          <h2 id="dialog-title">Project title</h2>
-        </div>
-        <button class="dialog-close" type="button" aria-label="关闭项目详情">Close <span>×</span></button>
-      </div>
-      <div class="dialog-content">
-        <div class="dialog-stage">
-          <button class="slide-nav slide-prev" type="button" aria-label="上一页">←</button>
-          <figure>
-            <img id="dialog-image" src="" alt="">
-            <figcaption>
-              <span id="dialog-caption">Project overview</span>
-              <span id="dialog-count">01 / 01</span>
-            </figcaption>
-          </figure>
-          <button class="slide-nav slide-next" type="button" aria-label="下一页">→</button>
-        </div>
-        <aside class="dialog-sidebar">
-          <p id="dialog-description"></p>
-          <div id="dialog-role" class="dialog-role"></div>
-          <div id="dialog-thumbs" class="dialog-thumbs" aria-label="案例页面缩略图"></div>
-        </aside>
-      </div>
-    </div>
-  </dialog>
+  <script>
+    (() => {
+      const cover = document.getElementById("cover");
+      const phone = document.getElementById("phone");
+      const dial = document.getElementById("dial");
+      const numbers = document.getElementById("numbers");
+      const portfolio = document.getElementById("portfolio");
+      const soundToggle = document.getElementById("soundToggle");
+      const cursorStar = document.getElementById("cursorStar");
+      const readoutIndex = document.getElementById("readoutIndex");
+      const readoutLabel = document.getElementById("readoutLabel");
+      const chapterToast = document.getElementById("chapterToast");
+      const portfolioPage = new URL("portfolio-site/index.html", window.location.href);
 
-  <div class="toast" id="toast" role="status" aria-live="polite">Email copied</div>
-  <script src="app.js?v=4"></script>
+      const chapters = {
+        "1": { label: "About me", target: "#about", index: "01" },
+        "2": { label: "Selected work", target: "#work", index: "02" },
+        "3": { label: "Skills & experience", target: "#process", index: "03" },
+        "0": { label: "Contact", target: "#contact", index: "04" }
+      };
+
+      function chapterDestination(chapter) {
+        return new URL(chapter.target, portfolioPage).href;
+      }
+
+      const digitOrder = ["4", "3", "2", "1", "0", "9", "8", "7", "6", "5"];
+      digitOrder.forEach((digit, index) => {
+        const chapter = chapters[digit];
+        const button = document.createElement(chapter ? "a" : "button");
+        button.className = "number";
+        if (chapter) button.href = chapterDestination(chapter);
+        else button.type = "button";
+        button.style.setProperty("--angle", `${index * 36}deg`);
+        button.dataset.digit = digit;
+        button.setAttribute("aria-label", chapter
+          ? `${digit}：${chapter.label}`
+          : `数字 ${digit}`);
+        button.innerHTML = `<span class="digit">${digit}</span><span class="star" aria-hidden="true"></span>`;
+
+        button.addEventListener("pointerenter", () => {
+          const chapter = chapters[digit];
+          readoutIndex.textContent = chapter ? chapter.index : "·";
+          readoutLabel.textContent = chapter ? chapter.label : "Dial only";
+          button.classList.add("is-active");
+        });
+        button.addEventListener("pointerleave", () => button.classList.remove("is-active"));
+        button.addEventListener("focus", () => {
+          const chapter = chapters[digit];
+          readoutIndex.textContent = chapter ? chapter.index : "·";
+          readoutLabel.textContent = chapter ? chapter.label : "Dial only";
+        });
+        button.addEventListener("click", (event) => {
+          event.stopPropagation();
+          if (performance.now() < suppressClickUntil) {
+            event.preventDefault();
+            return;
+          }
+          playMechanicalClick(.7);
+          if (!chapter) {
+            showToast(`${digit} / DIAL ONLY`);
+            return;
+          }
+          showToast(`${chapter.index} / ${chapter.label.toUpperCase()}`);
+          const localTarget = document.querySelector(chapter.target);
+          if (localTarget) {
+            event.preventDefault();
+            localTarget.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+        numbers.appendChild(button);
+      });
+
+      const title = "Portfolio";
+      portfolio.setAttribute("aria-label", title);
+      title.split("").forEach((letter, index) => {
+        const span = document.createElement("span");
+        span.className = "char";
+        span.textContent = letter;
+        span.style.setProperty("--i", index);
+        span.setAttribute("aria-hidden", "true");
+        portfolio.appendChild(span);
+      });
+      requestAnimationFrame(() => requestAnimationFrame(() => cover.classList.add("is-loaded")));
+
+      let rotation = 0;
+      let velocity = 0;
+      let dragging = false;
+      let pointerDown = false;
+      let dragOriginX = 0;
+      let dragOriginY = 0;
+      let pointerAngle = 0;
+      let lastPointerAngle = 0;
+      let lastMoveTime = 0;
+      let lastTickSlot = 0;
+      let settleTarget = 0;
+      let animationFrame = 0;
+      let suppressClickUntil = 0;
+      let soundEnabled = false;
+      let audioContext = null;
+      let toastTimer = 0;
+
+      function centerOf(element) {
+        const rect = phone.getBoundingClientRect();
+        return { x: rect.left + rect.width / 2, y: rect.top + rect.height / 2 };
+      }
+
+      function angleAt(clientX, clientY) {
+        const center = centerOf(phone);
+        return Math.atan2(clientY - center.y, clientX - center.x) * 180 / Math.PI;
+      }
+
+      function shortestDelta(next, previous) {
+        let delta = next - previous;
+        while (delta > 180) delta -= 360;
+        while (delta < -180) delta += 360;
+        return delta;
+      }
+
+      function renderDial() {
+        dial.style.transform = `rotate(${rotation}deg)`;
+        const slot = Math.round(rotation / 36);
+        if (slot !== lastTickSlot && (dragging || Math.abs(velocity) > .008)) {
+          playMechanicalClick(Math.min(1, .46 + Math.abs(velocity) * 1.2));
+          lastTickSlot = slot;
+        }
+      }
+
+      function startDrag(event) {
+        if (event.button !== undefined && event.button !== 0) return;
+        pointerDown = true;
+        dragOriginX = event.clientX;
+        dragOriginY = event.clientY;
+        cancelAnimationFrame(animationFrame);
+        pointerAngle = angleAt(event.clientX, event.clientY);
+        lastPointerAngle = pointerAngle;
+        lastMoveTime = performance.now();
+        velocity = 0;
+        lastTickSlot = Math.round(rotation / 36);
+        settleDial.last = null;
+        createPixelBurst(event.clientX, event.clientY, 4);
+      }
+
+      function moveDrag(event) {
+        if (!pointerDown) return;
+        const dragDistance = Math.hypot(
+          event.clientX - dragOriginX,
+          event.clientY - dragOriginY
+        );
+        if (!dragging) {
+          if (dragDistance < 6) return;
+          dragging = true;
+          phone.classList.add("dragging");
+          phone.setPointerCapture?.(event.pointerId);
+        }
+        const now = performance.now();
+        const dt = Math.max(8, now - lastMoveTime);
+        const nextAngle = angleAt(event.clientX, event.clientY);
+        const delta = shortestDelta(nextAngle, lastPointerAngle);
+        rotation += delta;
+        velocity = Math.max(-.08, Math.min(.08, delta / dt));
+        lastPointerAngle = nextAngle;
+        lastMoveTime = now;
+        if (Math.abs(delta) > .25) suppressClickUntil = now + 120;
+        renderDial();
+      }
+
+      function finishDrag(event) {
+        if (!pointerDown && !dragging) return;
+        const wasDragging = dragging;
+        const clickedChapter = !wasDragging && document
+          .elementFromPoint(event.clientX, event.clientY)
+          ?.closest("a.number[href]");
+        pointerDown = false;
+        dragging = false;
+        phone.classList.remove("dragging");
+        if (!wasDragging) {
+          if (clickedChapter) {
+            clickedChapter.click();
+            suppressClickUntil = performance.now() + 300;
+          }
+          return;
+        }
+        if (phone.hasPointerCapture?.(event.pointerId)) {
+          phone.releasePointerCapture(event.pointerId);
+        }
+        const sinceMove = performance.now() - lastMoveTime;
+        if (sinceMove > 65) velocity *= .35;
+        const projected = rotation + Math.max(-95, Math.min(95, velocity * 420));
+        settleTarget = Math.round(projected / 36) * 36;
+        velocity = Math.max(-.055, Math.min(.055, velocity * .62));
+        animationFrame = requestAnimationFrame(settleDial);
+      }
+
+      function settleDial(timestamp) {
+        const state = settleDial.last || (settleDial.last = { time: timestamp });
+        const dt = Math.min(32, timestamp - state.time || 16);
+        state.time = timestamp;
+
+        const displacement = settleTarget - rotation;
+        const step = dt / 16;
+        velocity = (velocity + displacement * .075 * step) * Math.pow(.76, step);
+        rotation += velocity * step;
+        if (Math.abs(displacement) < .04 && Math.abs(velocity) < .008) {
+          rotation = settleTarget;
+          velocity = 0;
+          renderDial();
+          settleDial.last = null;
+          return;
+        }
+
+        renderDial();
+        animationFrame = requestAnimationFrame(settleDial);
+      }
+
+      phone.addEventListener("pointerdown", startDrag);
+      phone.addEventListener("pointermove", moveDrag);
+      phone.addEventListener("pointerup", finishDrag);
+      phone.addEventListener("pointercancel", finishDrag);
+      phone.addEventListener("lostpointercapture", (event) => {
+        if (dragging) finishDrag(event);
+      });
+
+      function ensureAudio() {
+        if (!audioContext) {
+          const AudioCtor = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtor) return false;
+          audioContext = new AudioCtor();
+        }
+        if (audioContext.state === "suspended") audioContext.resume();
+        return true;
+      }
+
+      function playMechanicalClick(intensity = 1) {
+        if (!soundEnabled || !ensureAudio()) return;
+        const now = audioContext.currentTime;
+        const osc = audioContext.createOscillator();
+        const gain = audioContext.createGain();
+        const filter = audioContext.createBiquadFilter();
+        osc.type = "square";
+        osc.frequency.setValueAtTime(1550, now);
+        osc.frequency.exponentialRampToValueAtTime(420, now + .035);
+        filter.type = "bandpass";
+        filter.frequency.value = 1100;
+        filter.Q.value = 1.8;
+        gain.gain.setValueAtTime(.0001, now);
+        gain.gain.exponentialRampToValueAtTime(.045 * intensity, now + .002);
+        gain.gain.exponentialRampToValueAtTime(.0001, now + .048);
+        osc.connect(filter).connect(gain).connect(audioContext.destination);
+        osc.start(now);
+        osc.stop(now + .052);
+
+        const noise = audioContext.createBuffer(1, Math.floor(audioContext.sampleRate * .022), audioContext.sampleRate);
+        const data = noise.getChannelData(0);
+        for (let i = 0; i < data.length; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / data.length);
+        const source = audioContext.createBufferSource();
+        const noiseGain = audioContext.createGain();
+        source.buffer = noise;
+        noiseGain.gain.setValueAtTime(.022 * intensity, now);
+        noiseGain.gain.exponentialRampToValueAtTime(.0001, now + .025);
+        source.connect(noiseGain).connect(audioContext.destination);
+        source.start(now);
+      }
+
+      soundToggle.addEventListener("click", () => {
+        soundEnabled = !soundEnabled;
+        soundToggle.setAttribute("aria-pressed", String(soundEnabled));
+        soundToggle.setAttribute("aria-label", soundEnabled ? "关闭机械音效" : "开启机械音效");
+        soundToggle.querySelector("span:last-child").textContent = soundEnabled ? "Sound on" : "Sound off";
+        if (soundEnabled) {
+          ensureAudio();
+          playMechanicalClick(.55);
+        }
+      });
+
+      function showToast(message) {
+        chapterToast.textContent = message;
+        chapterToast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = window.setTimeout(() => chapterToast.classList.remove("show"), 1600);
+      }
+
+      let starX = -100;
+      let starY = -100;
+      window.addEventListener("pointermove", (event) => {
+        starX = event.clientX;
+        starY = event.clientY;
+        cursorStar.style.transform = `translate(${starX}px, ${starY}px) rotate(${starX * .03}deg)`;
+        cursorStar.classList.add("visible");
+      }, { passive: true });
+      window.addEventListener("pointerleave", () => cursorStar.classList.remove("visible"));
+
+      function createPixelBurst(x, y, amount = 8) {
+        const colors = ["#58a7c4", "#ffd6e7", "#181817", "#a9d4db"];
+        for (let index = 0; index < amount; index++) {
+          const particle = document.createElement("span");
+          const angle = (Math.PI * 2 * index) / amount + Math.random() * .45;
+          const distance = 24 + Math.random() * 48;
+          particle.className = "pixel-burst";
+          particle.style.left = `${x}px`;
+          particle.style.top = `${y}px`;
+          particle.style.setProperty("--dx", `${Math.cos(angle) * distance}px`);
+          particle.style.setProperty("--dy", `${Math.sin(angle) * distance}px`);
+          particle.style.setProperty("--particle-color", colors[index % colors.length]);
+          document.body.appendChild(particle);
+          particle.addEventListener("animationend", () => particle.remove(), { once: true });
+        }
+      }
+
+      window.addEventListener("pointerdown", (event) => {
+        if (event.pointerType === "mouse") createPixelBurst(event.clientX, event.clientY);
+      }, { passive: true });
+    })();
+  </script>
 </body>
 </html>
