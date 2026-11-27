@@ -3,11 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="汪静 Sherry Wang 的作品集：AI 创意设计、商业 IP 与视觉设计。">
+  <meta name="description" content="汪静 Sherry Wang 的作品集：AI 创意工作流、商业 IP、视觉实验与品牌设计。">
   <meta name="theme-color" content="#e9e8e2">
   <title>Sherry Wang - AI Creative Designer</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sherry Wang - AI Creative Designer">
+  <meta property="og:description" content="AI 创意工作流、商业 IP、视觉实验与品牌设计。">
+  <meta property="og:url" content="https://rusagi1999.github.io/sherry-wang-portfolio/">
+  <meta property="og:image" content="https://rusagi1999.github.io/sherry-wang-portfolio/assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sherry Wang - AI Creative Designer">
+  <meta name="twitter:description" content="AI 创意工作流、商业 IP、视觉实验与品牌设计。">
+  <meta name="twitter:image" content="https://rusagi1999.github.io/sherry-wang-portfolio/assets/og-cover.jpg">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=4">
+  <link rel="stylesheet" href="styles.css?v=5">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -20,12 +29,51 @@
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="site-nav" id="site-nav" aria-label="主导航">
-      <a href="#work">Selected Work</a>
-      <a href="#about">About</a>
-      <a href="#process">Process</a>
-      <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+      <a href="#work" data-section="work">
+        <span class="nav-number">01</span>
+        <span class="nav-label">Work <i class="nav-star" aria-hidden="true">✳</i></span>
+        <small>AI Workflow<br>从 AI 图到规模化模板系统</small>
+        <b aria-hidden="true">↗</b>
+      </a>
+      <a href="#about" data-section="about">
+        <span class="nav-number">02</span>
+        <span class="nav-label">About <i class="nav-star" aria-hidden="true">✳</i></span>
+        <small>Designer<br>经验、方法与工作背景</small>
+        <b aria-hidden="true">↗</b>
+      </a>
+      <a href="#process" data-section="process">
+        <span class="nav-number">03</span>
+        <span class="nav-label">Process <i class="nav-star" aria-hidden="true">✳</i></span>
+        <small>From brief<br>从需求到可验证系统</small>
+        <b aria-hidden="true">↗</b>
+      </a>
+      <a href="#archive" data-section="archive">
+        <span class="nav-number">04</span>
+        <span class="nav-label">Archive <i class="nav-star" aria-hidden="true">✳</i></span>
+        <small>Visual archive<br>节庆、IP 与商业视觉</small>
+        <b aria-hidden="true">↗</b>
+      </a>
+      <a class="nav-contact" href="#contact" data-section="contact">
+        <span class="nav-number">05</span>
+        <span class="nav-label">Let's talk <i class="nav-star" aria-hidden="true">✳</i></span>
+        <small>Collaboration<br>一起把好想法做出来</small>
+        <b aria-hidden="true">↗</b>
+      </a>
     </nav>
+    <div class="nav-progress" aria-live="polite">
+      <span id="navProgress">00</span><i>/ 05</i>
+    </div>
   </header>
+  <div class="menu-scrim" aria-hidden="true"></div>
+
+  <nav class="chapter-rail" aria-label="章节导航">
+    <span class="rail-line" aria-hidden="true"></span>
+    <a href="#work" data-section="work"><i></i><span>01 Work</span></a>
+    <a href="#about" data-section="about"><i></i><span>02 About</span></a>
+    <a href="#process" data-section="process"><i></i><span>03 Process</span></a>
+    <a href="#archive" data-section="archive"><i></i><span>04 Archive</span></a>
+    <a href="#contact" data-section="contact"><i></i><span>05 Contact</span></a>
+  </nav>
 
   <main>
     <section class="hero" id="home">
@@ -52,7 +100,12 @@
         </div>
 
         <div class="hero-art reveal">
-          <div class="hero-card">
+          <div class="hero-dial-ghost" aria-hidden="true">
+            <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+            <span>6</span><span>7</span><span>8</span><span>9</span><span>0</span>
+            <b>✳</b>
+          </div>
+          <div class="hero-card" data-parallax=".035">
             <img src="assets/site-cover-intro.webp" alt="汪静作品集封面中的复古电话拼贴">
             <span class="sticker sticker-pink">Make<br>it real!</span>
             <span class="sticker sticker-cyan">AI × Design</span>
@@ -138,7 +191,7 @@
           <div class="tape tape-top" aria-hidden="true"></div>
           <img src="assets/portrait.webp" alt="汪静的肖像">
           <span class="portrait-caption">Sherry / Hubei Institute of Fine Arts</span>
-          <span class="portrait-stamp" aria-hidden="true">5<br><small>years</small></span>
+          <span class="portrait-stamp" aria-hidden="true"><span class="count-value" data-count="5">5</span><br><small>years</small></span>
         </div>
 
         <div class="about-copy">
@@ -146,7 +199,7 @@
           <h2 class="reveal">Hi, I'm <em>Sherry.</em><br>Designer, system-builder,<br>curious human.</h2>
           <div class="about-text reveal">
             <p>5 年视觉设计经验，专注 AIGC 视觉探索与商业 IP 设计。从电商、餐饮到校园与社交媒体，我习惯在复杂场景里找到清晰、有趣、能被用户感受到的表达。</p>
-            <p>目前就职于 Canva 可画，担任 Graphic Designer。擅长将创意构思、趋势洞察与 AI 生成素材结合，并通过构图、排版与后期制作，把想法变成完整的视觉作品。</p>
+            <p>2021—2026 年任职于 Canva 可画，担任 Graphic Designer。擅长将创意构思、趋势洞察与 AI 生成素材结合，并通过构图、排版与后期制作，把想法变成完整的视觉作品。</p>
           </div>
 
           <div class="facts reveal">
@@ -182,7 +235,7 @@
         <p>设计不是孤立的画面输出。<br>它需要被理解、被使用、被验证。</p>
       </div>
 
-      <div class="process-track">
+      <div class="process-track" id="processTrack">
         <article class="process-step reveal">
           <span class="step-no">01</span>
           <div class="step-icon icon-target" aria-hidden="true"></div>
@@ -269,12 +322,14 @@
           <div><span>WeChat</span><p>Kuromi_iukio</p></div>
           <div><span>Location</span><p>China · Flexible / Remote</p></div>
         </div>
-        <div class="contact-mark" aria-hidden="true">AW</div>
+        <div class="contact-mark" aria-hidden="true" data-parallax=".025">AW</div>
       </div>
       <footer class="site-footer section-shell">
         <span>© 2026 Sherry Wang</span>
         <span>AI Creative Designer</span>
-        <a href="assets/portfolio.pdf?v=hd" target="_blank" rel="noopener">Download full portfolio ↗</a>
+        <a class="portfolio-download" href="assets/portfolio.pdf?v=hd" target="_blank" rel="noopener">
+          Download full portfolio ↗ <small>PDF · 15.6 MB</small>
+        </a>
       </footer>
     </section>
   </main>
@@ -302,14 +357,31 @@
         </div>
         <aside class="dialog-sidebar">
           <p id="dialog-description"></p>
+          <div id="dialog-stats" class="dialog-stats" aria-label="项目核心数据"></div>
           <div id="dialog-role" class="dialog-role"></div>
+          <div id="dialog-tools" class="dialog-tools"></div>
+          <button class="compare-toggle" id="compare-toggle" type="button" hidden>Compare AI → final</button>
           <div id="dialog-thumbs" class="dialog-thumbs" aria-label="案例页面缩略图"></div>
         </aside>
+      </div>
+      <div class="compare-stage" id="compare-stage" hidden>
+        <button class="compare-back" id="compare-back" type="button">Back to case pages ←</button>
+        <div class="compare-frame">
+          <img id="compare-before" alt="AI 生成与迭代阶段">
+          <div class="compare-after"><img id="compare-after" alt="最终模板与质量控制阶段"></div>
+          <span class="compare-label compare-label-before">AI / Iteration</span>
+          <span class="compare-label compare-label-after">Final / System</span>
+        </div>
+        <label class="compare-control">
+          <span>拖动查看</span>
+          <input id="compare-range" type="range" min="12" max="88" value="50" aria-label="比较 AI 阶段与最终模板">
+        </label>
       </div>
     </div>
   </dialog>
 
   <div class="toast" id="toast" role="status" aria-live="polite">Email copied</div>
-  <script src="app.js?v=4"></script>
+  <div class="site-cursor" id="siteCursor" aria-hidden="true"><span></span></div>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

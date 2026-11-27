@@ -4,6 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#e9e6de">
+  <meta name="description" content="汪静 Sherry Wang 的作品集：AI 创意工作流、商业 IP、视觉实验与品牌设计。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sherry Wang - AI Creative Designer">
+  <meta property="og:description" content="用拨号盘选择章节，浏览 AI Workflow、IP Collaboration、Visual Expressions 与 Branding。">
+  <meta property="og:url" content="https://rusagi1999.github.io/sherry-wang-portfolio/">
+  <meta property="og:image" content="https://rusagi1999.github.io/sherry-wang-portfolio/portfolio-site/assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sherry Wang - AI Creative Designer">
+  <meta name="twitter:description" content="AI 创意工作流、商业 IP、视觉实验与品牌设计。">
+  <meta name="twitter:image" content="https://rusagi1999.github.io/sherry-wang-portfolio/portfolio-site/assets/og-cover.jpg">
   <link rel="icon" href="portfolio-site/assets/favicon.svg" type="image/svg+xml">
   <title>Sherry Wang - Portfolio</title>
   <style>
@@ -414,6 +424,46 @@
       animation: digitHop .38s var(--ease);
     }
 
+    .number.is-selected {
+      filter: brightness(1.08);
+      box-shadow:
+        inset 0 .2cqw .35cqw rgba(255,255,255,.95),
+        inset 0 -.18cqw .35cqw rgba(0,0,0,.12),
+        0 0 0 .35cqw rgba(245,183,209,.78),
+        0 .28cqw .5cqw rgba(0,0,0,.26);
+    }
+
+    .number.is-selected .digit {
+      animation: digitHop .34s var(--ease) 2;
+    }
+
+    .number-label {
+      position: absolute;
+      z-index: 12;
+      left: 7.3cqw;
+      top: 50%;
+      width: max-content;
+      max-width: 13cqw;
+      padding: .52cqw .72cqw;
+      border: .1cqw solid var(--ink);
+      background: var(--pink-bright);
+      font-family: "PortfolioPixel", monospace;
+      font-size: .53cqw;
+      line-height: 1.35;
+      text-transform: uppercase;
+      box-shadow: .12cqw .15cqw 0 rgba(24,24,23,.14);
+      opacity: 0;
+      transform: translate(-4px, -50%);
+      pointer-events: none;
+      transition: opacity .2s, transform .25s var(--ease);
+    }
+
+    .number:hover .number-label,
+    .number:focus-visible .number-label {
+      opacity: 1;
+      transform: translate(0, -50%);
+    }
+
     .number:hover .star,
     .number:focus-visible .star,
     .number.is-active .star {
@@ -574,6 +624,15 @@
       opacity: 1;
     }
 
+    .receipt:hover .barcode {
+      animation: barcodeJump .52s steps(4, end) infinite alternate;
+    }
+
+    @keyframes barcodeJump {
+      from { transform: scaleY(.86); opacity: .68; }
+      to { transform: scaleY(1.08); opacity: 1; }
+    }
+
     .receipt-left {
       --receipt-rotate: -5deg;
       left: 3.4cqw;
@@ -703,6 +762,71 @@
       font-weight: 400;
       letter-spacing: .04em;
       text-transform: uppercase;
+    }
+
+    .hint {
+      transition: opacity .7s var(--ease), transform .7s var(--ease);
+    }
+
+    .hint.is-hidden {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+
+    .enter-link {
+      position: absolute;
+      z-index: 12;
+      left: calc(50% + 10.4cqw);
+      bottom: 2.35cqw;
+      min-width: 7.3cqw;
+      padding: .78cqw 1cqw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .9cqw;
+      border: .1cqw solid var(--ink);
+      background: var(--ink);
+      color: var(--paper-light);
+      font-family: "PortfolioPixel", monospace;
+      font-size: .56cqw;
+      text-transform: uppercase;
+      transition: color .25s, background .25s, transform .25s var(--ease);
+    }
+
+    .enter-link:hover {
+      color: var(--ink);
+      background: var(--pink-bright);
+      transform: translateY(-2px);
+    }
+
+    .enter-link span {
+      font-size: .9cqw;
+      transition: transform .25s var(--ease);
+    }
+
+    .enter-link:hover span {
+      transform: translateY(3px);
+    }
+
+    .page-transition {
+      position: fixed;
+      z-index: 90;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: "PortfolioPixel", monospace;
+      font-size: 7cqw;
+      pointer-events: none;
+      opacity: 0;
+      clip-path: circle(0 at var(--transition-x, 50%) var(--transition-y, 50%));
+      transition: clip-path .62s var(--ease), opacity .3s;
+    }
+
+    .page-transition.is-leaving {
+      opacity: 1;
+      clip-path: circle(150% at var(--transition-x, 50%) var(--transition-y, 50%));
     }
 
     .cursor-star {
@@ -873,7 +997,7 @@
       .portfolio {
         top: 27.5%;
         width: 98%;
-        font-size: min(19.6vw, 126px);
+        font-size: min(14.9vw, 92px);
         -webkit-text-stroke-width: .05em;
       }
 
@@ -942,6 +1066,28 @@
         display: none;
       }
 
+      .number-label {
+        display: none;
+      }
+
+      .enter-link {
+        left: auto;
+        right: 16px;
+        bottom: 18px;
+        min-width: 76px;
+        padding: 10px 12px;
+        font-size: 8px;
+        transform: none;
+      }
+
+      .enter-link:hover {
+        transform: translateY(-2px);
+      }
+
+      .enter-link span {
+        font-size: 14px;
+      }
+
       .cursor-star {
         display: none;
       }
@@ -960,6 +1106,7 @@
       *::after {
         animation-duration: .01ms !important;
         animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
         scroll-behavior: auto !important;
       }
     }
@@ -1034,10 +1181,14 @@
       <span id="readoutIndex">01</span>
       <strong id="readoutLabel">Drag the dial</strong>
     </div>
+    <a class="enter-link" href="portfolio-site/index.html#work">
+      Enter <span aria-hidden="true">↓</span>
+    </a>
 
-    <p class="hint"><b>Drag / click</b>转动拨号盘，选择一个章节</p>
+    <p class="hint" id="dialHint"><b>Drag / click</b>转动拨号盘，选择一个章节</p>
     <div class="chapter-toast" id="chapterToast" role="status"></div>
     <div class="cursor-star" id="cursorStar" aria-hidden="true"></div>
+    <div class="page-transition" id="pageTransition" aria-hidden="true">PORTO<span>✳</span>LIO</div>
   </main>
 
   <script>
@@ -1052,44 +1203,57 @@
       const readoutIndex = document.getElementById("readoutIndex");
       const readoutLabel = document.getElementById("readoutLabel");
       const chapterToast = document.getElementById("chapterToast");
+      const dialHint = document.getElementById("dialHint");
+      const pageTransition = document.getElementById("pageTransition");
       const portfolioPage = new URL("portfolio-site/index.html", window.location.href);
 
       const chapters = {
-        "1": { label: "About me", target: "#about", index: "01" },
-        "2": { label: "Selected work", target: "#work", index: "02" },
-        "3": { label: "Skills & experience", target: "#process", index: "03" },
-        "0": { label: "Contact", target: "#contact", index: "04" }
+        "1": { label: "AI Workflow", target: "#work", project: "workflow", index: "01" },
+        "2": { label: "IP Collaboration", target: "#work", project: "ip", index: "02" },
+        "3": { label: "Visual Expressions", target: "#work", project: "expressions", index: "03" },
+        "4": { label: "Branding", target: "#work", project: "branding", index: "04" },
+        "5": { label: "About me", target: "#about", index: "05" },
+        "6": { label: "Process", target: "#process", index: "06" },
+        "7": { label: "Visual Archive", target: "#archive", index: "07" },
+        "8": { label: "Contact", target: "#contact", index: "08" },
+        "9": { label: "Full portfolio PDF", target: "assets/portfolio.pdf", index: "09", pdf: true },
+        "0": { label: "All selected work", target: "#work", index: "00" }
       };
 
       function chapterDestination(chapter) {
-        return new URL(chapter.target, portfolioPage).href;
+        const destination = new URL(chapter.target, portfolioPage);
+        if (chapter.project) destination.searchParams.set("project", chapter.project);
+        return destination.href;
       }
 
       const digitOrder = ["4", "3", "2", "1", "0", "9", "8", "7", "6", "5"];
       digitOrder.forEach((digit, index) => {
         const chapter = chapters[digit];
-        const button = document.createElement(chapter ? "a" : "button");
+        const button = document.createElement("a");
         button.className = "number";
-        if (chapter) button.href = chapterDestination(chapter);
-        else button.type = "button";
+        button.href = chapterDestination(chapter);
+        if (chapter.pdf) {
+          button.target = "_blank";
+          button.rel = "noopener";
+        }
         button.style.setProperty("--angle", `${index * 36}deg`);
         button.dataset.digit = digit;
-        button.setAttribute("aria-label", chapter
-          ? `${digit}：${chapter.label}`
-          : `数字 ${digit}`);
-        button.innerHTML = `<span class="digit">${digit}</span><span class="star" aria-hidden="true"></span>`;
+        button.setAttribute("aria-label", `${digit}：${chapter.label}`);
+        button.innerHTML = `
+          <span class="digit">${digit}</span>
+          <span class="star" aria-hidden="true"></span>
+          <span class="number-label" aria-hidden="true">${chapter.label}</span>
+        `;
 
         button.addEventListener("pointerenter", () => {
-          const chapter = chapters[digit];
-          readoutIndex.textContent = chapter ? chapter.index : "·";
-          readoutLabel.textContent = chapter ? chapter.label : "Dial only";
+          readoutIndex.textContent = chapter.index;
+          readoutLabel.textContent = chapter.label;
           button.classList.add("is-active");
         });
         button.addEventListener("pointerleave", () => button.classList.remove("is-active"));
         button.addEventListener("focus", () => {
-          const chapter = chapters[digit];
-          readoutIndex.textContent = chapter ? chapter.index : "·";
-          readoutLabel.textContent = chapter ? chapter.label : "Dial only";
+          readoutIndex.textContent = chapter.index;
+          readoutLabel.textContent = chapter.label;
         });
         button.addEventListener("click", (event) => {
           event.stopPropagation();
@@ -1098,19 +1262,57 @@
             return;
           }
           playMechanicalClick(.7);
-          if (!chapter) {
-            showToast(`${digit} / DIAL ONLY`);
+          showToast(`${chapter.index} / ${chapter.label.toUpperCase()}`);
+          if (chapter.pdf) {
+            event.preventDefault();
+            const pdfWindow = window.open(button.href, "_blank", "noopener");
+            if (pdfWindow) pdfWindow.opener = null;
+            button.classList.add("is-selected");
+            dialHint.classList.add("is-hidden");
+            spinDialTo(index);
             return;
           }
-          showToast(`${chapter.index} / ${chapter.label.toUpperCase()}`);
-          const localTarget = document.querySelector(chapter.target);
-          if (localTarget) {
-            event.preventDefault();
-            localTarget.scrollIntoView({ behavior: "smooth", block: "start" });
+          if (window.location.protocol === "file:") {
+            dialHint.classList.add("is-hidden");
+            spinDialTo(index);
+            return;
           }
+          event.preventDefault();
+          suppressClickUntil = performance.now() + 1400;
+          numbers.querySelectorAll(".number").forEach((item) => item.classList.remove("is-selected"));
+          button.classList.add("is-selected");
+          readoutIndex.textContent = chapter.index;
+          readoutLabel.textContent = chapter.label;
+          dialHint.classList.add("is-hidden");
+
+          const rect = button.getBoundingClientRect();
+          const x = rect.left + rect.width / 2;
+          const y = rect.top + rect.height / 2;
+          createPixelBurst(x, y, 16);
+          spinDialTo(index);
+
+          window.setTimeout(() => {
+            pageTransition.style.setProperty("--transition-x", `${x}px`);
+            pageTransition.style.setProperty("--transition-y", `${y}px`);
+            pageTransition.classList.add("is-leaving");
+            window.setTimeout(() => {
+              window.location.assign(button.href);
+            }, 270);
+          }, 560);
         });
         numbers.appendChild(button);
       });
+
+      function spinDialTo(index) {
+        const currentAngle = ((rotation % 360) + 360) % 360;
+        const desiredAngle = ((-index * 36) % 360 + 360) % 360;
+        let delta = ((desiredAngle - currentAngle + 540) % 360) - 180;
+        if (Math.abs(delta) < 24) delta += delta < 0 ? -360 : 360;
+        cancelAnimationFrame(animationFrame);
+        settleTarget = rotation + delta;
+        velocity = Math.sign(delta) * .035;
+        animationFrame = requestAnimationFrame(settleDial);
+      }
 
       const title = "Portfolio";
       portfolio.setAttribute("aria-label", title);
@@ -1123,6 +1325,7 @@
         portfolio.appendChild(span);
       });
       requestAnimationFrame(() => requestAnimationFrame(() => cover.classList.add("is-loaded")));
+      window.setTimeout(() => dialHint.classList.add("is-hidden"), 3000);
 
       let rotation = 0;
       let velocity = 0;
@@ -1218,7 +1421,7 @@
         if (!wasDragging) {
           if (clickedChapter) {
             clickedChapter.click();
-            suppressClickUntil = performance.now() + 300;
+            suppressClickUntil = Math.max(suppressClickUntil, performance.now() + 300);
           }
           return;
         }
